@@ -1,0 +1,22 @@
+[
+  {
+    "id": "SmdtXVoHYXg",
+    "url": "https://www.youtube.com/watch?v=SmdtXVoHYXg",
+    "title": "Tutorial conexión tablero estrella triangulo",
+    "description": "Tutorial conexión tablero estrella triangulo.",
+    "tags": [
+      "video",
+      "estrella-triangulo",
+      "estrella triangulo",
+      "tutorial"
+    ],
+    "thumbs": {
+      "default": "https://img.youtube.com/vi/SmdtXVoHYXg/default.jpg",
+      "mq": "https://img.youtube.com/vi/SmdtXVoHYXg/mqdefault.jpg",
+      "hq": "https://img.youtube.com/vi/SmdtXVoHYXg/hqdefault.jpg",
+      "sd": "https://img.youtube.com/vi/SmdtXVoHYXg/sddefault.jpg",
+      "max": "https://img.youtube.com/vi/SmdtXVoHYXg/maxresdefault.jpg"
+    },
+    "source_type": "youtube"
+  }
+]

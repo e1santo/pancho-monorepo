@@ -1,0 +1,28 @@
+# Node / JS
+node_modules/
+dist/
+build/
+.cache/
+coverage/
+
+# Next/React/Vite/etc
+.next/
+out/
+.vercel/
+.vite/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Subproyectos: NO versionar uploads
+pancho-api/uploads/
+pancho-trainer/uploads/
+pancho-chatbot/uploads/
+
+# SO/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
